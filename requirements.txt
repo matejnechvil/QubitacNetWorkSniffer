@@ -2,3 +2,5 @@ scapy
 fastapi
 uvicorn
 geoip2
+psycopg
+python-dotenv

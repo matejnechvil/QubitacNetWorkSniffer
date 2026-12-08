@@ -11,7 +11,8 @@ def parse_packet(packet):
         "protocol": "OTHER",
         "src_port": None,
         "dst_port": None,
-        "size": len(packet)
+        "size": len(packet),
+        "timestamp": float(packet.time)
     }
 
     if TCP in packet:
